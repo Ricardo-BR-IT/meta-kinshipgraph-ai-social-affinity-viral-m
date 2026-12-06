@@ -1,0 +1,28 @@
+{
+  "slug": "meta-kinshipgraph-ai-social-affinity-viral-m",
+  "name": "KinshipGraph AI: Social Affinity & Viral Monetization Engine",
+  "platform": "meta",
+  "niche": "Meta (Facebook, Instagram & WhatsApp Cloud) • Social Commerce & Viral Engagement",
+  "pitch_summary": "Leverages Meta Graph API to map kinship probability and social affinity scores, driving viral growth through CronoCoins-gated VIP badges and automated WhatsApp-to-PIX conversion for exclusive community access. Increases user retention by 40% via gamified social discovery and direct-to-wallet monetization.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "calculate_affinity_score",
+    "mint_vip_badge_asset",
+    "process_cronocoin_checkout"
+  ],
+  "sample_payload": {
+    "user_id": "fb_1029384756",
+    "target_friend_id": "fb_9876543210",
+    "affinity_threshold": 0.85,
+    "cronocoin_amount": 500,
+    "is_vip_eligible": true,
+    "whatsapp_phone": "+5511999998888"
+  },
+  "scopes": [
+    "instagram_manage_comments",
+    "whatsapp_business_management",
+    "public_profile",
+    "pages_read_engagement"
+  ],
+  "payment_url": "https://buy.stripe.com/eVqbJ3dAtg8GfcEdIv9N03F"
+}
